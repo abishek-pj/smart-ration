@@ -1,0 +1,50 @@
+[
+  {
+    "id": "poll1",
+    "shopId": "s1",
+    "plannedDate": "2026-08-12",
+    "timeSlot": "08:00-10:00",
+    "visitorKey": "demo1",
+    "createdAt": "2026-08-12T07:00:00Z"
+  },
+  {
+    "id": "poll2",
+    "shopId": "s1",
+    "plannedDate": "2026-08-12",
+    "timeSlot": "10:00-12:00",
+    "visitorKey": "demo2",
+    "createdAt": "2026-08-12T07:00:00Z"
+  },
+  {
+    "id": "poll3",
+    "shopId": "s1",
+    "plannedDate": "2026-08-12",
+    "timeSlot": "10:00-12:00",
+    "visitorKey": "demo3",
+    "createdAt": "2026-08-12T07:00:00Z"
+  },
+  {
+    "id": "poll4",
+    "shopId": "s1",
+    "plannedDate": "2026-08-12",
+    "timeSlot": "14:00-16:00",
+    "visitorKey": "demo4",
+    "createdAt": "2026-08-12T07:00:00Z"
+  },
+  {
+    "id": "poll5",
+    "shopId": "s1",
+    "plannedDate": "2026-08-12",
+    "timeSlot": "16:00-18:00",
+    "visitorKey": "demo5",
+    "createdAt": "2026-08-12T07:00:00Z"
+  },
+  {
+    "id": "poll6",
+    "shopId": "s1",
+    "plannedDate": "2026-08-12",
+    "timeSlot": "16:00-18:00",
+    "visitorKey": "demo6",
+    "createdAt": "2026-08-12T07:00:00Z"
+  }
+]

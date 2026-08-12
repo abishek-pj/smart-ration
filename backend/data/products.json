@@ -1,0 +1,42 @@
+[
+  {
+    "id": "p1",
+    "name": "Rice",
+    "category": "Staples",
+    "unit": "kg",
+    "icon": "🍚",
+    "active": true
+  },
+  {
+    "id": "p2",
+    "name": "Sugar",
+    "category": "Staples",
+    "unit": "kg",
+    "icon": "🍬",
+    "active": true
+  },
+  {
+    "id": "p3",
+    "name": "Wheat",
+    "category": "Staples",
+    "unit": "kg",
+    "icon": "🌾",
+    "active": true
+  },
+  {
+    "id": "p4",
+    "name": "Dal",
+    "category": "Pulses",
+    "unit": "kg",
+    "icon": "🫘",
+    "active": true
+  },
+  {
+    "id": "p5",
+    "name": "Oil",
+    "category": "Cooking",
+    "unit": "litres",
+    "icon": "🫗",
+    "active": true
+  }
+]

@@ -1,0 +1,13 @@
+[
+  {
+    "id": "h1",
+    "shopId": "s1",
+    "productId": "p1",
+    "adminId": "u2",
+    "fieldChanged": "quantity",
+    "oldValue": "300",
+    "newValue": "250",
+    "timestamp": "2026-08-12T09:20:00Z",
+    "remarks": "50 kg distributed"
+  }
+]

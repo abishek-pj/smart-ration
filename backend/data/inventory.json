@@ -1,0 +1,72 @@
+[
+  {
+    "id": "i1",
+    "shopId": "s1",
+    "productId": "p1",
+    "quantity": 250,
+    "price": 3,
+    "lowStockThreshold": 30,
+    "distributionStatus": "CURRENTLY_DISTRIBUTING",
+    "expectedArrival": "2026-08-15",
+    "arrivalQuantity": 300,
+    "arrivalStatus": "EXPECTED",
+    "remarks": "",
+    "lastUpdated": "2026-08-12T09:20:00Z"
+  },
+  {
+    "id": "i2",
+    "shopId": "s1",
+    "productId": "p2",
+    "quantity": 15,
+    "price": 13.5,
+    "lowStockThreshold": 25,
+    "distributionStatus": "CURRENTLY_DISTRIBUTING",
+    "expectedArrival": "2026-08-17",
+    "arrivalQuantity": 100,
+    "arrivalStatus": "EXPECTED",
+    "remarks": "",
+    "lastUpdated": "2026-08-12T09:10:00Z"
+  },
+  {
+    "id": "i3",
+    "shopId": "s1",
+    "productId": "p3",
+    "quantity": 0,
+    "price": 2,
+    "lowStockThreshold": 20,
+    "distributionStatus": "OUT_OF_STOCK",
+    "expectedArrival": null,
+    "arrivalQuantity": 0,
+    "arrivalStatus": "CANCELLED",
+    "remarks": "Awaiting next allocation",
+    "lastUpdated": "2026-08-12T08:50:00Z"
+  },
+  {
+    "id": "i4",
+    "shopId": "s1",
+    "productId": "p4",
+    "quantity": 45,
+    "price": 25,
+    "lowStockThreshold": 15,
+    "distributionStatus": "CURRENTLY_DISTRIBUTING",
+    "expectedArrival": null,
+    "arrivalQuantity": 0,
+    "arrivalStatus": "EXPECTED",
+    "remarks": "",
+    "lastUpdated": "2026-08-12T09:00:00Z"
+  },
+  {
+    "id": "i5",
+    "shopId": "s1",
+    "productId": "p5",
+    "quantity": 20,
+    "price": 30,
+    "lowStockThreshold": 10,
+    "distributionStatus": "NOT_STARTED",
+    "expectedArrival": "2026-08-18",
+    "arrivalQuantity": 50,
+    "arrivalStatus": "EXPECTED",
+    "remarks": "",
+    "lastUpdated": "2026-08-12T08:30:00Z"
+  }
+]

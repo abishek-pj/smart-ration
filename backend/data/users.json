@@ -1,0 +1,26 @@
+[
+  {
+    "id": "u1",
+    "name": "Smart Ration Admin",
+    "email": "ration@gmail.com",
+    "passwordHash": "$2a$10$ScGNMYLg0.AfHHBHRyDTS.qQKgDmUfrzTfB2eNycaU.DnuX6.xdja",
+    "role": "SUPER_ADMIN",
+    "shopId": null
+  },
+  {
+    "id": "u2",
+    "name": "Anna Nagar Seller",
+    "email": "seller@smartration.local",
+    "passwordHash": "$2a$10$MZ2Xr7UNSyFhlzZY..6q1usYkt6O1aPHSIOph2koFU37iEqN/qMsu",
+    "role": "SHOP_ADMIN",
+    "shopId": "s1"
+  },
+  {
+    "id": "u3",
+    "name": "Demo Citizen",
+    "email": "user@smartration.local",
+    "passwordHash": "$2a$10$iB3XCp3bFlV7owXXKAZMPO3YZMIvZAVizZckbEbZV2rKjJxWHcKSO",
+    "role": "PUBLIC_USER",
+    "shopId": null
+  }
+]

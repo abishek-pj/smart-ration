@@ -1,0 +1,11 @@
+[
+  {
+    "id": "a1",
+    "shopId": "s1",
+    "title": "Rice stock available",
+    "message": "Rice is currently available. Next stock expected 15 August.",
+    "createdAt": "2026-08-12T08:00:00Z",
+    "adminId": "u2",
+    "active": true
+  }
+]
